@@ -2,7 +2,7 @@ class unescapeOutRule {
     public static void main() {
          for(Account acc : Trigger.new) {
 
-          String html = acc.Description;
+          String html = acc.Description; 
 
              validateData(html);
          }

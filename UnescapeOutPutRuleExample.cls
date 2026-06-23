@@ -6,6 +6,6 @@ class unescapeOutRule {
 
              validateData(html);
          }
-         Trigger.new[0].addError(msg, false);
+         Trigger.new[0].addError(msg, false); 
     }
 }
